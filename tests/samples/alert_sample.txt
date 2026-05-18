@@ -1,0 +1,7 @@
+Alert: Suspicious Process Execution
+Host: WORKSTATION-01
+User: jdoe
+Timestamp: 2026-05-17T10:00:00Z
+Process: C:\Users\jdoe\AppData\Local\Temp\invoice.exe
+Hash: 5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8
+Remote IP: 185.199.110.153
