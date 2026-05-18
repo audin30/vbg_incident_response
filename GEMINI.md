@@ -24,3 +24,12 @@ When given an alert or log snippet, extract the following:
 Use the following pattern-matching principles:
 - Exclude internal RFC1918 IPs unless lateral movement is suspected.
 - Exclude common benign domains (e.g., google.com, microsoft.com).
+
+### 2. Log Analysis (`log-analyzer`)
+For local log files, use `run_shell_command` with focused CLI tools:
+- `grep -E` for pattern searching.
+- `awk` for column extraction and counting.
+- `jq` for JSON logs.
+- `tail/head` for sampling.
+
+Goal: Identify outliers, frequent hitters, and specific IoC matches.
