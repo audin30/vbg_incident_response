@@ -33,3 +33,13 @@ For local log files, use `run_shell_command` with focused CLI tools:
 - `tail/head` for sampling.
 
 Goal: Identify outliers, frequent hitters, and specific IoC matches.
+
+### 3. TI Enrichment & Reporting
+Once IoCs are extracted:
+1. Automatically run `ti-master-enricher` or individual TI skills (VT/OTX/GreyNoise) for each observable.
+2. Compile a "Triage Report" with the following sections:
+   - **Executive Summary**: Brief overview of the threat.
+   - **Local Findings**: Summary of matches in local logs.
+   - **TI Context**: What global sources say about the IoCs.
+   - **Verdict**: (Malicious | Suspicious | Benign) with confidence level.
+   - **Next Steps**: Recommended actions for the responder.
